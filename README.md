@@ -13,5 +13,4 @@ To use my script, please:
    it will recognize normal illust and gif ugoira automatically.
 
 ## Dependencies
-```bash
-pip install -r requirements.txt
+see requirements.txt
